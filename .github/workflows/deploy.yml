@@ -8,6 +8,8 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       # Step 1: Checkout the repository
@@ -55,4 +57,4 @@ jobs:
         with:
           branch: gh-pages  # The branch to deploy to
           folder: build/web  # The folder to deploy
-          token: ${{ secrets.TOKEN }}  # Authentication token
+          token: ${{ secrets.GITHUB_TOKEN }}  # Built-in GitHub Actions token
