@@ -1,10 +1,8 @@
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'craft_folio.dart';
 
-void main() async {
-  // Ensure Flutter bindings are initialized before running any async code
+void main() {
   WidgetsFlutterBinding.ensureInitialized();
   runApp(const ProviderScope(child: DevCraftFolio()));
 }
@@ -16,8 +14,18 @@ class DevCraftFolio extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Dev-Craftfolio',
-      home: const CraftFolio(), // Updated homepage widget
+      title: 'Minarul Ali · Craftfolio',
+      theme: ThemeData(
+        brightness: Brightness.dark,
+        scaffoldBackgroundColor: const Color(0xFF0B0F17),
+        colorScheme: const ColorScheme.dark(
+          primary: Color(0xFF5B8CFF),
+          secondary: Color(0xFF38BDF8),
+          surface: Color(0xFF111827),
+        ),
+        useMaterial3: true,
+      ),
+      home: const CraftFolio(),
     );
   }
 }

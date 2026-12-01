@@ -1,71 +1,150 @@
 {
   "name": "Minarul Ali",
+  "headline": "Mobile & AI Systems Architect · 7+ Years Experience",
+  "availability": "Available for Global Remote · US / UK / AU / Worldwide",
+  "location": "Remote · India (IST)",
+  "profile_image": "",
   "contact": {
     "phone": "+919434520740",
     "email": "minarul.ali@outlook.com",
-    "linkedin": "https://www.linkedin.com/in/minarulali",
-    "github": "https://github.com/m1narul"
+    "linkedin": "https://www.linkedin.com/in/minarulali/",
+    "github": "https://github.com/m1narul",
+    "x": "https://x.com/_minarul_ali",
+    "portfolio": "https://m1narul.github.io/craftfolio/"
   },
-  "summary": "Experienced Mobile Application Developer with 5+ years of expertise in Dart and Flutter, specializing in intuitive and robust mobile solutions. Proficient in Android development, transforming client requirements into functional applications.",
+  "summary": "Senior Software Engineer and Mobile & AI Architect with 7+ years of experience shipping B2C Flutter apps serving 50,000+ active users at 99.99% uptime and engineering autonomous local-LLM pipelines (Savage Studio).",
+  "stats": [
+    {"value": "7+ yrs", "label": "Production Engineering"},
+    {"value": "50k+", "label": "Active B2C Users"},
+    {"value": "99.99%", "label": "App Reliability"},
+    {"value": "6 Langs", "label": "Autonomous AI Pipeline"}
+  ],
   "skills": {
-    "technical": [
-      "Dart",
+    "Mobile & Frontend": [
       "Flutter",
-      "Android Development",
-      "Java",
-      "Kotlin",
+      "Dart",
+      "Android (Kotlin / Java)",
+      "Riverpod / Bloc",
+      "Clean Architecture",
+      "Flutter Web",
+      "Animations & Hero UX"
+    ],
+    "AI & Automation": [
+      "Local LLMs (Ollama / MLX)",
+      "Autonomous Agents",
+      "Playwright Browser Automation",
+      "Vision & OCR Pipelines",
+      "TTS & Audio Mixing",
+      "FFmpeg Video Engineering"
+    ],
+    "Backend & Cloud": [
+      "Python",
+      "FastAPI",
       "RESTful APIs",
       "Firebase",
       "SQLite",
-      "Git/GitHub",
-      "Agile/Scrum Methodologies"
+      "Git / GitHub Actions"
     ],
-    "soft": [
-      "Problem-Solving",
-      "Team Collaboration",
-      "Communication",
-      "Project Management",
-      "Client Interaction"
+    "Leadership": [
+      "System Architecture",
+      "Product Ownership",
+      "Cross-Functional Delivery",
+      "Performance Optimization"
     ]
   },
   "experience": [
     {
+      "title": "Associate Software Developer · AI & Mobile Automation",
+      "company": "Utah Tech Labs",
+      "location": "Remote",
+      "duration": "2024 - Present",
+      "responsibilities": [
+        "Driving mobile engineering and AI workflow automation initiatives across production systems.",
+        "Architecting scalable cross-platform experiences and automated QA/delivery pipelines."
+      ]
+    },
+    {
       "title": "Mobile Application Engineer",
-      "company": "Techno Exponent, Kolkata",
+      "company": "Techno Exponent",
+      "location": "Kolkata",
       "duration": "08/2021 - 09/2024",
       "responsibilities": [
-        "Developed apps for beat customization, fuel management, doctor-patient interactions, and ride-sharing.",
-        "Enhanced salon booking and payment processing systems."
+        "Architected and shipped B2C Flutter apps serving 50,000+ active users with 99.99% uptime.",
+        "Built real-time ride-sharing, healthcare, fuel management, and payment-integrated booking apps."
       ]
     },
     {
       "title": "Flutter Developer",
-      "company": "Ivan Infotech, Kolkata",
+      "company": "Ivan Infotech",
+      "location": "Kolkata",
       "duration": "07/2020 - 07/2021",
       "responsibilities": [
-        "Created job matching platform and e-commerce app.",
-        "Built logistics tracking app."
+        "Built job-matching, e-commerce, and live logistics tracking mobile applications in Flutter."
       ]
     },
     {
       "title": "Android & Flutter Developer",
-      "company": "ColorBracket Technologies, Durgapur",
+      "company": "ColorBracket Technologies",
+      "location": "Durgapur",
       "duration": "12/2018 - 06/2020",
       "responsibilities": [
-        "Developed healthcare management apps."
+        "Developed healthcare management and patient engagement Android & Flutter applications."
       ]
     }
   ],
   "education": {
-    "degree": "M.C.A.",
+    "degree": "Master of Computer Applications (M.C.A.)",
     "university": "KIIT University, Bhubaneswar",
     "duration": "07/2015 - 05/2017"
   },
   "projects": [
     {
+      "id": "savage-studio",
+      "name": "Savage Studio",
+      "tagline": "Autonomous 6-Language AI Video & Publishing OS",
+      "description": "End-to-end autonomous media & creator operating system running locally on Apple Silicon (M5 32 GB). Combines local LLMs (Ollama/MLX), vision analysis, multi-language TTS, FFmpeg motion rendering, and multi-platform scheduling/publishing.",
+      "highlights": [
+        "Runs 6 languages (EN, HI, BN, ID, ES, TR) from raw gameplay or knowledge topics to published YouTube, Facebook, Instagram, LinkedIn, and X posts.",
+        "Includes autonomous Upload Manager, Critic QA loop, Sound/Video Asset Libraries, and Job & Résumé auto-apply agents."
+      ],
+      "stack": ["Python", "FastAPI", "Local LLMs", "MLX / Ollama", "FFmpeg", "Playwright"],
+      "link": "https://github.com/m1narul",
+      "image": "",
+      "video": "",
+      "audio": "",
+      "featured": true
+    },
+    {
+      "id": "nuritopia-wallet",
       "name": "Nuritopia Wallet",
-      "description": "A Bitcoin wallet app available on the Google Play Store.",
-      "link": "https://play.google.com/store/apps/details?id=com.nuritopia.wallet"
+      "tagline": "Production B2C Mobile Crypto Wallet",
+      "description": "Secure, high-reliability Flutter mobile wallet published on Google Play Store, engineered for smooth onboarding, real-time balances, and rock-solid transaction flows.",
+      "highlights": [
+        "Shipped to production on Google Play Store with clean state management and responsive Material UI.",
+        "Engineered with strict security practices and resilient API synchronization."
+      ],
+      "stack": ["Flutter", "Dart", "Android", "REST APIs", "Crypto"],
+      "link": "https://play.google.com/store/apps/details?id=com.nuritopia.wallet",
+      "image": "",
+      "video": "",
+      "audio": "",
+      "featured": true
+    },
+    {
+      "id": "b2c-flutter-scale",
+      "name": "50k+ User B2C Mobile Suite",
+      "tagline": "Ride-Sharing, Healthcare & FinTech Apps",
+      "description": "Led architecture and delivery of multiple production Flutter & native Android applications across ride-sharing, doctor-patient telemedicine, logistics, and salon payments.",
+      "highlights": [
+        "Scaled to 50,000+ active users while maintaining 99.99% crash-free reliability.",
+        "Optimized frame rendering, offline caching, and payment gateway integrations."
+      ],
+      "stack": ["Flutter", "Dart", "Kotlin", "Firebase", "SQLite"],
+      "link": "https://www.linkedin.com/in/minarulali/",
+      "image": "",
+      "video": "",
+      "audio": "",
+      "featured": true
     }
   ]
 }

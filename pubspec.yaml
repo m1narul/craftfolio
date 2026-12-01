@@ -29,3 +29,4 @@ flutter:
   assets:
     - config/
     - assets/
+    - assets/media/
