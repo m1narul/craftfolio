@@ -14,10 +14,22 @@
   },
   "summary": "Senior Software Engineer and Mobile & AI Architect with 7+ years of experience shipping B2C Flutter apps serving 50,000+ active users at 99.99% uptime and engineering autonomous local-LLM pipelines (Savage Studio).",
   "stats": [
-    {"value": "7+ yrs", "label": "Production Engineering"},
-    {"value": "50k+", "label": "Active B2C Users"},
-    {"value": "99.99%", "label": "App Reliability"},
-    {"value": "6 Langs", "label": "Autonomous AI Pipeline"}
+    {
+      "value": "7+ yrs",
+      "label": "Production Engineering"
+    },
+    {
+      "value": "50k+",
+      "label": "Active B2C Users"
+    },
+    {
+      "value": "99.99%",
+      "label": "App Reliability"
+    },
+    {
+      "value": "6 Langs",
+      "label": "Autonomous AI Pipeline"
+    }
   ],
   "skills": {
     "Mobile & Frontend": [
@@ -107,11 +119,18 @@
         "Runs 6 languages (EN, HI, BN, ID, ES, TR) from raw gameplay or knowledge topics to published YouTube, Facebook, Instagram, LinkedIn, and X posts.",
         "Includes autonomous Upload Manager, Critic QA loop, Sound/Video Asset Libraries, and Job & Résumé auto-apply agents."
       ],
-      "stack": ["Python", "FastAPI", "Local LLMs", "MLX / Ollama", "FFmpeg", "Playwright"],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Local LLMs",
+        "MLX / Ollama",
+        "FFmpeg",
+        "Playwright"
+      ],
       "link": "https://github.com/m1narul",
       "image": "",
-      "video": "",
-      "audio": "",
+      "video": "assets/media/limotion-1797380257.mp4",
+      "audio": "assets/media/fx_whoosh_hit.mp3",
       "featured": true
     },
     {
@@ -123,11 +142,17 @@
         "Shipped to production on Google Play Store with clean state management and responsive Material UI.",
         "Engineered with strict security practices and resilient API synchronization."
       ],
-      "stack": ["Flutter", "Dart", "Android", "REST APIs", "Crypto"],
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Android",
+        "REST APIs",
+        "Crypto"
+      ],
       "link": "https://play.google.com/store/apps/details?id=com.nuritopia.wallet",
       "image": "",
-      "video": "",
-      "audio": "",
+      "video": "assets/media/ba-1797429303.mp4",
+      "audio": "assets/media/fx_glass.mp3",
       "featured": true
     },
     {
@@ -139,7 +164,13 @@
         "Scaled to 50,000+ active users while maintaining 99.99% crash-free reliability.",
         "Optimized frame rendering, offline caching, and payment gateway integrations."
       ],
-      "stack": ["Flutter", "Dart", "Kotlin", "Firebase", "SQLite"],
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Kotlin",
+        "Firebase",
+        "SQLite"
+      ],
       "link": "https://www.linkedin.com/in/minarulali/",
       "image": "",
       "video": "",
