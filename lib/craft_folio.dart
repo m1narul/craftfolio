@@ -1,5 +1,6 @@
 import 'package:craftfolio/model/info_model.dart';
 import 'package:craftfolio/provider/providers.dart';
+import 'package:craftfolio/utils/web_media.dart';
 import 'package:craftfolio/utils/web_open.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -665,8 +666,25 @@ class _ProjectDetailPage extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        if (p.video.isNotEmpty) Text('Video clip: ${p.video}', style: const TextStyle(fontSize: 15, color: Color(0xFFCBD5E1))),
-                        if (p.audio.isNotEmpty) Text('Sound clip: ${p.audio}', style: const TextStyle(fontSize: 15, color: Color(0xFFCBD5E1))),
+                        if (p.video.isNotEmpty) ...[
+                          const Text('Video Showcase', style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: Color(0xFF93C5FD))),
+                          const SizedBox(height: 10),
+                          buildEmbeddedMediaPlayer(source: p.video, isVideo: true),
+                          if (p.video.startsWith('http')) ...[
+                            const SizedBox(height: 8),
+                            TextButton.icon(
+                              onPressed: () => openExternalUrl(p.video),
+                              icon: const Icon(Icons.open_in_new, size: 15),
+                              label: const Text('Open video in new tab'),
+                            ),
+                          ],
+                        ],
+                        if (p.video.isNotEmpty && p.audio.isNotEmpty) const SizedBox(height: 16),
+                        if (p.audio.isNotEmpty) ...[
+                          const Text('Audio Showcase', style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: Color(0xFF93C5FD))),
+                          const SizedBox(height: 8),
+                          buildEmbeddedMediaPlayer(source: p.audio, isVideo: false),
+                        ],
                       ],
                     ),
                   ),
